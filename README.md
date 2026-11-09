@@ -4,7 +4,7 @@
 
 《Next.js从入门到项目实践》是一本「应用驱动型」的 Next.js 全栈开发实战书，带你从敲下第一行代码走到独立交付企业级 Web 应用。全书 42 章分四卷：基础入门篇讲 App Router 架构、页面与组件、链接导航、样式系统、图片与字体优化、预渲染与水合、布局模板；路由与渲染进阶篇深入动态路由与 generateStaticParams、路由组、平行路由与中断路由、中间件、服务端与客户端组件、缓存策略、use cache 指令、重新验证机制与 Server Actions；第三卷补齐表单、Route Handlers、错误与加载边界等全栈基本功；第四卷进入双案例实战与测试收官，覆盖 SSO 登录、多租户身份、RBAC 权限矩阵、OAuth 授权码流、vitest 测试策略与全书架构复盘。
 
-技术栈与版本：基于 Next.js 15.x (App Router) 与 React 19.x，TypeScript strict 模式，配套 Tailwind CSS 4、Drizzle ORM 0.36.x 连接 PostgreSQL、Zustand 5、Vitest 2，运行环境为 Node.js 20 LTS；案例篇贯穿两个真实工程——建筑工程实验室管理系统与 SaaS 多租户身份平台。
+技术栈与版本：基于 Next.js 15.x (App Router) 与 React 19.x，TypeScript strict 模式，配套 Tailwind CSS 4、Drizzle ORM 0.36.x 连接 PostgreSQL、Zustand 5、Vitest 2，运行环境为 Node.js 20 LTS；案例篇贯穿两个真实工程——建筑工程实验室管理系统与 SaaS 多租户多应用身份平台。
 
 目标读者：具备 HTML/CSS/JavaScript 基础、了解 React 基本概念的前端开发者。学完本书，你将能独立构建包含认证（SSO/OAuth）、数据库与多租户权限等功能的企业级全栈应用，掌握从项目初始化到生产部署的完整流程。
 
@@ -23,7 +23,7 @@
 | 仓库名 | 说明 |
 | :--- | :--- |
 | [lab-management-system-nextjs](https://github.com/zcqiand/lab-management-system-nextjs) @ v0.3.86-20260926 | 建筑工程实验室管理系统：Next.js 15.x (App Router) + React 19.x + TypeScript 5.6.x strict + Drizzle ORM 0.36.x（postgres-js / PostgreSQL）+ Zustand 5.x + Tailwind CSS 4.x + Vitest 2.x，Node 20 LTS |
-| [saas-identity-platform-nextjs](https://github.com/zcqiand/saas-identity-platform-nextjs) @ v0.7.69-20260926 | SaaS 多租户身份平台：Next.js 15.x (App Router) + React 19.x + TypeScript 5.6.x strict + Drizzle ORM 0.36.x（pg-core / PostgreSQL）+ Zustand 5.x + Tailwind CSS 4.x + Vitest 2.x，Node 20 LTS |
+| [saas-identity-platform-nextjs](https://github.com/zcqiand/saas-identity-platform-nextjs) @ v0.7.69-20260926 | SaaS 多租户多应用身份平台：Next.js 15.x (App Router) + React 19.x + TypeScript 5.6.x strict + Drizzle ORM 0.36.x（pg-core / PostgreSQL）+ Zustand 5.x + Tailwind CSS 4.x + Vitest 2.x，Node 20 LTS |
 
 > 配套案例仓库为独立可跑工程，已冻结 tag，含完整测试与 CI，clone 即跑。
 
