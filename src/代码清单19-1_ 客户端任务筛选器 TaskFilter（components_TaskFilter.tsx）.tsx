@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-// TaskStatus 要到 19.3 的改造才会从 lib/data.ts 导出，按 19.4 的步骤顺序操作即可通过编译
+// TaskStatus 要到 19.3.3 的改造才会从 lib/data.ts 导出，按 19.4 的步骤顺序操作即可通过编译
 import type { Task, TaskStatus } from '@/lib/data';
 
 const STATUS_OPTIONS: { value: TaskStatus; label: string }[] = [

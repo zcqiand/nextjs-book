@@ -1,4 +1,4 @@
-// Task 8 预植版只注册 default 卡；Task 10 补全 12 卡注册（算法域模块已从
+// Task 8 预植版只注册 default 卡；Task 10 补全 11 卡注册（算法域模块已从
 // lab-management-system-shared/mocks/domain 逐字拷入本目录，见 cement-strength /
 // rebar-mechanics / rebar-welding 三个文件的来源注释）。
 // resolveParamInterfaceModel 对未注册 key 回退 DefaultParamCard（与 REF「白名单之外走 default」语义一致）。

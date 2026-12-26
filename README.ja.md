@@ -47,6 +47,6 @@ npm run dev
 
 ```
 src/
-├── 代码清单1-* … 代码清单41-*   # 第 1-41 章、合計 404 個のリストファイル（命名は「代码清单N-M_ 描述.扩展名」、すなわち ListingN-M_description.ext）
+├── 代码清单1-* … 代码清单41-*   # 第 1-41 章、合計 366 個のリストファイル（命名は「代码清单N-M_ 描述.扩展名」、すなわち ListingN-M_description.ext）
 └── extracted_code_manifest.json   # 全リストのインデックス（title/lang/chapter_file/line/extracted_file/source）
 ```

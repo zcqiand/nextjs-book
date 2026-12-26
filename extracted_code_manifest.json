@@ -96,18 +96,10 @@
     "source": null
   },
   {
-    "title": "代码清单1-16: 创建项目后的目录结构",
-    "lang": "text",
-    "chapter_file": "chapter-001.md",
-    "line": 424,
-    "extracted_file": "src\\代码清单1-16_ 创建项目后的目录结构.txt",
-    "source": null
-  },
-  {
     "title": "代码清单1-13: 启动开发服务器",
     "lang": "bash",
     "chapter_file": "chapter-001.md",
-    "line": 440,
+    "line": 424,
     "extracted_file": "src\\代码清单1-13_ 启动开发服务器.sh",
     "source": null
   },
@@ -144,70 +136,6 @@
     "source": null
   },
   {
-    "title": "代码清单2-3: 项目名称提示",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 174,
-    "extracted_file": "src\\代码清单2-3_ 项目名称提示.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单2-4: TypeScript 提示",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 181,
-    "extracted_file": "src\\代码清单2-4_ TypeScript 提示.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单2-5: ESLint 提示",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 188,
-    "extracted_file": "src\\代码清单2-5_ ESLint 提示.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单2-6: Tailwind CSS 提示",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 195,
-    "extracted_file": "src\\代码清单2-6_ Tailwind CSS 提示.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单2-7: src 目录提示",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 202,
-    "extracted_file": "src\\代码清单2-7_ src 目录提示.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单2-8: App Router 提示",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 209,
-    "extracted_file": "src\\代码清单2-8_ App Router 提示.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单2-9: Turbopack 提示",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 216,
-    "extracted_file": "src\\代码清单2-9_ Turbopack 提示.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单2-10: import alias 提示",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 223,
-    "extracted_file": "src\\代码清单2-10_ import alias 提示.txt",
-    "source": null
-  },
-  {
     "title": "代码清单2-11: 创建 Next.js 项目（命令行参数）",
     "lang": "bash",
     "chapter_file": "chapter-002.md",
@@ -224,14 +152,6 @@
     "source": null
   },
   {
-    "title": "代码清单2-13: 开发服务器启动输出",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 310,
-    "extracted_file": "src\\代码清单2-13_ 开发服务器启动输出.txt",
-    "source": null
-  },
-  {
     "title": "代码清单2-14: 路径别名与相对路径对比",
     "lang": "js",
     "chapter_file": "chapter-002.md",
@@ -245,30 +165,6 @@
     "chapter_file": "chapter-002.md",
     "line": 396,
     "extracted_file": "src\\代码清单2-15_ 创建 Next.js 项目.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单2-16: 配置 npm 镜像源",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 413,
-    "extracted_file": "src\\代码清单2-16_ 配置 npm 镜像源.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单2-17: 进入项目并打开编辑器",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 424,
-    "extracted_file": "src\\代码清单2-17_ 进入项目并打开编辑器.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单2-18: 用 VS Code 打开 page.tsx",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 432,
-    "extracted_file": "src\\代码清单2-18_ 用 VS Code 打开 page.tsx.txt",
     "source": null
   },
   {
@@ -293,14 +189,6 @@
     "chapter_file": "chapter-002.md",
     "line": 469,
     "extracted_file": "src\\代码清单2-21_ AboutPage 函数.tsx",
-    "source": null
-  },
-  {
-    "title": "代码清单2-22: 手动安装依赖",
-    "lang": "text",
-    "chapter_file": "chapter-002.md",
-    "line": 492,
-    "extracted_file": "src\\代码清单2-22_ 手动安装依赖.txt",
     "source": null
   },
   {
@@ -333,14 +221,6 @@
     "chapter_file": "chapter-002.md",
     "line": 529,
     "extracted_file": "src\\代码清单2-26_ 删除半成品并重试.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单3-1: 传统 Express 路由配置",
-    "lang": "text",
-    "chapter_file": "chapter-003.md",
-    "line": 17,
-    "extracted_file": "src\\代码清单3-1_ 传统 Express 路由配置.txt",
     "source": null
   },
   {
@@ -389,30 +269,6 @@
     "chapter_file": "chapter-003.md",
     "line": 495,
     "extracted_file": "src\\代码清单3-7_ 使用绝对路径（推荐）.tsx",
-    "source": null
-  },
-  {
-    "title": "代码清单3-8: 查看所有文件和目录",
-    "lang": "text",
-    "chapter_file": "chapter-003.md",
-    "line": 514,
-    "extracted_file": "src\\代码清单3-8_ 查看所有文件和目录.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单3-9: code src/app/layout.tsx",
-    "lang": "text",
-    "chapter_file": "chapter-003.md",
-    "line": 556,
-    "extracted_file": "src\\代码清单3-9_ code src_app_layout.tsx.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单3-10: code src/app/page.tsx",
-    "lang": "text",
-    "chapter_file": "chapter-003.md",
-    "line": 575,
-    "extracted_file": "src\\代码清单3-10_ code src_app_page.tsx.txt",
     "source": null
   },
   {
@@ -776,18 +632,10 @@
     "source": null
   },
   {
-    "title": "代码清单6-31: push 与 replace 导航示例",
-    "lang": "tsx",
-    "chapter_file": "chapter-006.md",
-    "line": 264,
-    "extracted_file": "src\\代码清单6-31_ push 与 replace 导航示例.tsx",
-    "source": null
-  },
-  {
     "title": "代码清单6-13: 创建任务后跳转",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 296,
+    "line": 268,
     "extracted_file": "src\\代码清单6-13_ 创建任务后跳转.tsx",
     "source": null
   },
@@ -795,7 +643,7 @@
     "title": "代码清单6-14: 引导流程用 replace",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 342,
+    "line": 314,
     "extracted_file": "src\\代码清单6-14_ 引导流程用 replace.tsx",
     "source": null
   },
@@ -803,7 +651,7 @@
     "title": "代码清单6-15: 删除任务后返回列表",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 361,
+    "line": 333,
     "extracted_file": "src\\代码清单6-15_ 删除任务后返回列表.tsx",
     "source": null
   },
@@ -811,7 +659,7 @@
     "title": "代码清单6-16: 带查询参数导航",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 389,
+    "line": 361,
     "extracted_file": "src\\代码清单6-16_ 带查询参数导航.tsx",
     "source": null
   },
@@ -819,7 +667,7 @@
     "title": "代码清单6-17: usePathname 高亮",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 417,
+    "line": 389,
     "extracted_file": "src\\代码清单6-17_ usePathname 高亮.tsx",
     "source": null
   },
@@ -827,7 +675,7 @@
     "title": "代码清单6-18: notFound 触发 404",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 498,
+    "line": 470,
     "extracted_file": "src\\代码清单6-18_ notFound 触发 404.tsx",
     "source": null
   },
@@ -835,7 +683,7 @@
     "title": "代码清单6-19: redirect 重定向",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 519,
+    "line": 491,
     "extracted_file": "src\\代码清单6-19_ redirect 重定向.tsx",
     "source": null
   },
@@ -843,7 +691,7 @@
     "title": "代码清单6-20: 导航后保持滚动位置",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 540,
+    "line": 512,
     "extracted_file": "src\\代码清单6-20_ 导航后保持滚动位置.tsx",
     "source": null
   },
@@ -851,7 +699,7 @@
     "title": "代码清单6-21: 启动开发服务器",
     "lang": "bash",
     "chapter_file": "chapter-006.md",
-    "line": 567,
+    "line": 539,
     "extracted_file": "src\\代码清单6-21_ 启动开发服务器.sh",
     "source": null
   },
@@ -859,7 +707,7 @@
     "title": "代码清单6-22: 根布局中的全局导航栏",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 579,
+    "line": 551,
     "extracted_file": "src\\代码清单6-22_ 根布局中的全局导航栏.tsx",
     "source": null
   },
@@ -867,7 +715,7 @@
     "title": "代码清单6-23: 全局样式",
     "lang": "css",
     "chapter_file": "chapter-006.md",
-    "line": 621,
+    "line": 593,
     "extracted_file": "src\\代码清单6-23_ 全局样式.css",
     "source": null
   },
@@ -875,7 +723,7 @@
     "title": "代码清单6-24: 带 active 状态的导航栏",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 698,
+    "line": 670,
     "extracted_file": "src\\代码清单6-24_ 带 active 状态的导航栏.tsx",
     "source": null
   },
@@ -883,7 +731,7 @@
     "title": "代码清单6-25: Navigation.module.css",
     "lang": "css",
     "chapter_file": "chapter-006.md",
-    "line": 733,
+    "line": 705,
     "extracted_file": "src\\代码清单6-25_ Navigation.module.css.css",
     "source": null
   },
@@ -891,7 +739,7 @@
     "title": "代码清单6-26: 可点击的任务列表页",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 766,
+    "line": 738,
     "extracted_file": "src\\代码清单6-26_ 可点击的任务列表页.tsx",
     "source": null
   },
@@ -899,7 +747,7 @@
     "title": "代码清单6-27: 任务详情页",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 809,
+    "line": 781,
     "extracted_file": "src\\代码清单6-27_ 任务详情页.tsx",
     "source": null
   },
@@ -907,7 +755,7 @@
     "title": "代码清单6-28: 前后任务导航",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 865,
+    "line": 837,
     "extracted_file": "src\\代码清单6-28_ 前后任务导航.tsx",
     "source": null
   },
@@ -915,7 +763,7 @@
     "title": "代码清单6-29: 提交后跳转的 contact 页",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 890,
+    "line": 862,
     "extracted_file": "src\\代码清单6-29_ 提交后跳转的 contact 页.tsx",
     "source": null
   },
@@ -923,8 +771,16 @@
     "title": "代码清单6-30: 提交成功页",
     "lang": "tsx",
     "chapter_file": "chapter-006.md",
-    "line": 944,
+    "line": 916,
     "extracted_file": "src\\代码清单6-30_ 提交成功页.tsx",
+    "source": null
+  },
+  {
+    "title": "代码清单6-31: push 与 replace 导航示例",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 948,
+    "extracted_file": "src\\代码清单6-31_ push 与 replace 导航示例.tsx",
     "source": null
   },
   {
@@ -1056,18 +912,10 @@
     "source": null
   },
   {
-    "title": "代码清单8-9: 成员页头像引用远程图",
-    "lang": "tsx",
-    "chapter_file": "chapter-008.md",
-    "line": 204,
-    "extracted_file": "src\\代码清单8-9_ 成员页头像引用远程图.tsx",
-    "source": null
-  },
-  {
     "title": "代码清单8-6: next/font/google 接入根布局",
     "lang": "tsx",
     "chapter_file": "chapter-008.md",
-    "line": 250,
+    "line": 210,
     "extracted_file": "src\\代码清单8-6_ next_font_google 接入根布局.tsx",
     "source": null
   },
@@ -1075,7 +923,7 @@
     "title": "代码清单8-7: metadata 导出含 openGraph",
     "lang": "tsx",
     "chapter_file": "chapter-008.md",
-    "line": 281,
+    "line": 241,
     "extracted_file": "src\\代码清单8-7_ metadata 导出含 openGraph.tsx",
     "source": null
   },
@@ -1083,8 +931,16 @@
     "title": "代码清单8-8: 生产构建与启动",
     "lang": "bash",
     "chapter_file": "chapter-008.md",
-    "line": 341,
+    "line": 301,
     "extracted_file": "src\\代码清单8-8_ 生产构建与启动.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单8-9: 成员页头像引用远程图",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 327,
+    "extracted_file": "src\\代码清单8-9_ 成员页头像引用远程图.tsx",
     "source": null
   },
   {
@@ -1144,14 +1000,6 @@
     "source": null
   },
   {
-    "title": "代码清单10-2: 布局嵌套层级",
-    "lang": "text",
-    "chapter_file": "chapter-010.md",
-    "line": 57,
-    "extracted_file": "src\\代码清单10-2_ 布局嵌套层级.txt",
-    "source": null
-  },
-  {
     "title": "代码清单10-3: src/app/(app)/layout.tsx",
     "lang": "typescript",
     "chapter_file": "chapter-010.md",
@@ -1205,14 +1053,6 @@
     "chapter_file": "chapter-010.md",
     "line": 364,
     "extracted_file": "src\\代码清单10-9_ 启动开发服务器.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单10-10: taskflow-board 目录结构",
-    "lang": "text",
-    "chapter_file": "chapter-010.md",
-    "line": 372,
-    "extracted_file": "src\\代码清单10-10_ taskflow-board 目录结构.txt",
     "source": null
   },
   {
@@ -1280,27 +1120,11 @@
     "source": null
   },
   {
-    "title": "代码清单10-19: 在线教育平台目录结构",
-    "lang": "text",
-    "chapter_file": "chapter-010.md",
-    "line": 943,
-    "extracted_file": "src\\代码清单10-19_ 在线教育平台目录结构.txt",
-    "source": null
-  },
-  {
     "title": "代码清单11-1: app/(app)/tasks/[taskId]/page.tsx",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
     "line": 43,
     "extracted_file": "src\\代码清单11-1_ app_(app)_tasks_[taskId]_page.tsx.tsx",
-    "source": null
-  },
-  {
-    "title": "代码清单11-2: 项目目录结构",
-    "lang": "text",
-    "chapter_file": "chapter-011.md",
-    "line": 82,
-    "extracted_file": "src\\代码清单11-2_ 项目目录结构.txt",
     "source": null
   },
   {
@@ -1325,14 +1149,6 @@
     "chapter_file": "chapter-011.md",
     "line": 140,
     "extracted_file": "src\\代码清单11-5_ 15 之前的旧写法（仅作对照）.tsx",
-    "source": null
-  },
-  {
-    "title": "代码清单11-6: 项目目录结构",
-    "lang": "text",
-    "chapter_file": "chapter-011.md",
-    "line": 159,
-    "extracted_file": "src\\代码清单11-6_ 项目目录结构.txt",
     "source": null
   },
   {
@@ -1408,22 +1224,6 @@
     "source": null
   },
   {
-    "title": "代码清单11-16: 构建输出",
-    "lang": "text",
-    "chapter_file": "chapter-011.md",
-    "line": 582,
-    "extracted_file": "src\\代码清单11-16_ 构建输出.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单11-17: 可选捕获段目录",
-    "lang": "text",
-    "chapter_file": "chapter-011.md",
-    "line": 602,
-    "extracted_file": "src\\代码清单11-17_ 可选捕获段目录.txt",
-    "source": null
-  },
-  {
     "title": "代码清单11-18: app/[[...slug]]/page.tsx",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
@@ -1432,27 +1232,11 @@
     "source": null
   },
   {
-    "title": "代码清单11-19: 文档路径目录",
-    "lang": "text",
-    "chapter_file": "chapter-011.md",
-    "line": 640,
-    "extracted_file": "src\\代码清单11-19_ 文档路径目录.txt",
-    "source": null
-  },
-  {
     "title": "代码清单11-20: app/docs/[...slug]/page.tsx",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
     "line": 652,
     "extracted_file": "src\\代码清单11-20_ app_docs_[...slug]_page.tsx.tsx",
-    "source": null
-  },
-  {
-    "title": "代码清单11-21: 项目目录结构",
-    "lang": "text",
-    "chapter_file": "chapter-011.md",
-    "line": 716,
-    "extracted_file": "src\\代码清单11-21_ 项目目录结构.txt",
     "source": null
   },
   {
@@ -1488,14 +1272,6 @@
     "source": null
   },
   {
-    "title": "代码清单11-26: 构建输出",
-    "lang": "text",
-    "chapter_file": "chapter-011.md",
-    "line": 924,
-    "extracted_file": "src\\代码清单11-26_ 构建输出.txt",
-    "source": null
-  },
-  {
     "title": "代码清单11-27: 对于 /boards/design-refresh/tasks/101",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
@@ -1504,43 +1280,11 @@
     "source": null
   },
   {
-    "title": "代码清单12-1: 项目目录结构/路径示意:app/(marketing)/about/page.tsx → /about",
-    "lang": "text",
-    "chapter_file": "chapter-012.md",
-    "line": 17,
-    "extracted_file": "src\\代码清单12-1_ 项目目录结构_路径示意_app_(marketing)_about_page.tsx → _about.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单12-2: 项目目录结构/路径示意:app/",
-    "lang": "text",
-    "chapter_file": "chapter-012.md",
-    "line": 52,
-    "extracted_file": "src\\代码清单12-2_ 项目目录结构_路径示意_app_.txt",
-    "source": null
-  },
-  {
     "title": "代码清单12-3: 任意 page.tsx 的通用占位模板",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
     "line": 111,
     "extracted_file": "src\\代码清单12-3_ 任意 page.tsx 的通用占位模板.tsx",
-    "source": null
-  },
-  {
-    "title": "代码清单12-4: 项目目录结构/路径示意:app/（重构前）",
-    "lang": "text",
-    "chapter_file": "chapter-012.md",
-    "line": 124,
-    "extracted_file": "src\\代码清单12-4_ 项目目录结构_路径示意_app_（重构前）.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单12-5: 项目目录结构/路径示意:app/（重构后）",
-    "lang": "text",
-    "chapter_file": "chapter-012.md",
-    "line": 142,
-    "extracted_file": "src\\代码清单12-5_ 项目目录结构_路径示意_app_（重构后）.txt",
     "source": null
   },
   {
@@ -1568,14 +1312,6 @@
     "source": null
   },
   {
-    "title": "代码清单12-9: 项目目录结构/路径示意:app/(app)/tasks/",
-    "lang": "text",
-    "chapter_file": "chapter-012.md",
-    "line": 300,
-    "extracted_file": "src\\代码清单12-9_ 项目目录结构_路径示意_app_(app)_tasks_.txt",
-    "source": null
-  },
-  {
     "title": "代码清单12-10: app/(app)/tasks/layout.tsx",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
@@ -1589,14 +1325,6 @@
     "chapter_file": "chapter-012.md",
     "line": 336,
     "extracted_file": "src\\代码清单12-11_ app_(app)_tasks_[status]_page.tsx.tsx",
-    "source": null
-  },
-  {
-    "title": "代码清单13-1: 项目目录结构/路径示意:app/(admin)/dashboard/（双槽结构）",
-    "lang": "text",
-    "chapter_file": "chapter-013.md",
-    "line": 33,
-    "extracted_file": "src\\代码清单13-1_ 项目目录结构_路径示意_app_(admin)_dashboard_（双槽结构）.txt",
     "source": null
   },
   {
@@ -1645,14 +1373,6 @@
     "chapter_file": "chapter-013.md",
     "line": 216,
     "extracted_file": "src\\代码清单13-7_ app_(admin)_dashboard_@activity_loading.tsx.tsx",
-    "source": null
-  },
-  {
-    "title": "代码清单13-8: 项目目录结构/路径示意:app/（一级拦截模态结构）",
-    "lang": "text",
-    "chapter_file": "chapter-013.md",
-    "line": 244,
-    "extracted_file": "src\\代码清单13-8_ 项目目录结构_路径示意_app_（一级拦截模态结构）.txt",
     "source": null
   },
   {
@@ -1784,18 +1504,10 @@
     "source": null
   },
   {
-    "title": "代码清单15-9: app/(app)/boards/page.tsx",
-    "lang": "tsx",
-    "chapter_file": "chapter-015.md",
-    "line": 232,
-    "extracted_file": "src\\代码清单15-9_ app_(app)_boards_page.tsx.tsx",
-    "source": null
-  },
-  {
     "title": "代码清单15-4: app/(app)/boards/task-card.tsx（示意清单）",
     "lang": "tsx",
     "chapter_file": "chapter-015.md",
-    "line": 278,
+    "line": 236,
     "extracted_file": "src\\代码清单15-4_ app_(app)_boards_task-card.tsx（示意清单）.tsx",
     "source": null
   },
@@ -1803,7 +1515,7 @@
     "title": "代码清单15-5: app/actions.ts（示意清单）",
     "lang": "ts",
     "chapter_file": "chapter-015.md",
-    "line": 337,
+    "line": 295,
     "extracted_file": "src\\代码清单15-5_ app_actions.ts（示意清单）.ts",
     "source": null
   },
@@ -1811,7 +1523,7 @@
     "title": "代码清单15-6: app/(app)/tasks/[taskId]/complete-button.tsx",
     "lang": "tsx",
     "chapter_file": "chapter-015.md",
-    "line": 369,
+    "line": 327,
     "extracted_file": "src\\代码清单15-6_ app_(app)_tasks_[taskId]_complete-button.tsx.tsx",
     "source": null
   },
@@ -1819,7 +1531,7 @@
     "title": "代码清单15-7: app/(app)/tasks/[taskId]/page.tsx",
     "lang": "tsx",
     "chapter_file": "chapter-015.md",
-    "line": 415,
+    "line": 373,
     "extracted_file": "src\\代码清单15-7_ app_(app)_tasks_[taskId]_page.tsx.tsx",
     "source": null
   },
@@ -1827,8 +1539,16 @@
     "title": "代码清单15-8: 终端验证命令",
     "lang": "bash",
     "chapter_file": "chapter-015.md",
-    "line": 474,
+    "line": 432,
     "extracted_file": "src\\代码清单15-8_ 终端验证命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-9: app/(app)/boards/page.tsx",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 442,
+    "extracted_file": "src\\代码清单15-9_ app_(app)_boards_page.tsx.tsx",
     "source": null
   },
   {
@@ -2144,14 +1864,6 @@
     "source": null
   },
   {
-    "title": "代码清单21-1: 项目目录结构/路径示意:app/（feedback 新增文件与既有结构并存关系）",
-    "lang": "text",
-    "chapter_file": "chapter-021.md",
-    "line": 29,
-    "extracted_file": "src\\代码清单21-1_ 项目目录结构_路径示意_app_（feedback 新增文件与既有结构并存关系）.txt",
-    "source": null
-  },
-  {
     "title": "代码清单21-2: app/(app)/feedback/page.tsx",
     "lang": "tsx",
     "chapter_file": "chapter-021.md",
@@ -2264,18 +1976,10 @@
     "source": null
   },
   {
-    "title": "代码清单23-6: app/(app)/tasks/[taskId]/comment-list.tsx（升级：错误横幅）",
-    "lang": "tsx",
-    "chapter_file": "chapter-023.md",
-    "line": 257,
-    "extracted_file": "src\\代码清单23-6_ app_(app)_tasks_[taskId]_comment-list.tsx（升级：错误横幅）.tsx",
-    "source": null
-  },
-  {
     "title": "代码清单23-4: app/(app)/tasks/[taskId]/page.tsx",
     "lang": "tsx",
     "chapter_file": "chapter-023.md",
-    "line": 393,
+    "line": 271,
     "extracted_file": "src\\代码清单23-4_ app_(app)_tasks_[taskId]_page.tsx.tsx",
     "source": null
   },
@@ -2283,8 +1987,16 @@
     "title": "代码清单23-5: 评论区实战验证",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
-    "line": 438,
+    "line": 316,
     "extracted_file": "src\\代码清单23-5_ 评论区实战验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单23-6: app/(app)/tasks/[taskId]/comment-list.tsx（升级：错误横幅）",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.md",
+    "line": 338,
+    "extracted_file": "src\\代码清单23-6_ app_(app)_tasks_[taskId]_comment-list.tsx（升级：错误横幅）.tsx",
     "source": null
   },
   {
@@ -2323,7 +2035,7 @@
     "title": "代码清单24-6: 启动开发服务器",
     "lang": "bash",
     "chapter_file": "chapter-024.md",
-    "line": 265,
+    "line": 283,
     "extracted_file": "src\\代码清单24-6_ 启动开发服务器.sh",
     "source": null
   },
@@ -2331,16 +2043,8 @@
     "title": "代码清单24-7: 生产模式构建并启动",
     "lang": "bash",
     "chapter_file": "chapter-024.md",
-    "line": 275,
+    "line": 293,
     "extracted_file": "src\\代码清单24-7_ 生产模式构建并启动.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单24-5: 本节新增文件目录结构",
-    "lang": "text",
-    "chapter_file": "chapter-024.md",
-    "line": 285,
-    "extracted_file": "src\\代码清单24-5_ 本节新增文件目录结构.txt",
     "source": null
   },
   {
@@ -2397,14 +2101,6 @@
     "chapter_file": "chapter-025.md",
     "line": 230,
     "extracted_file": "src\\代码清单25-7_ 跟练运行命令.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单25-8: 加载序列记录模板",
-    "lang": "text",
-    "chapter_file": "chapter-025.md",
-    "line": 243,
-    "extracted_file": "src\\代码清单25-8_ 加载序列记录模板.txt",
     "source": null
   },
   {
@@ -2923,7 +2619,7 @@
     "title": "代码清单36-1: 登录页提交与状态码分诊",
     "lang": "typescript",
     "chapter_file": "chapter-036.md",
-    "line": 30,
+    "line": 32,
     "extracted_file": "src\\代码清单36-1_ 登录页提交与状态码分诊.ts",
     "source": "code/cases/saas-identity-platform-nextjs/src/app/login/page.tsx"
   },
@@ -2931,7 +2627,7 @@
     "title": "代码清单36-2: 登录接口：锁定检查、凭据比对与 JWT 签发",
     "lang": "typescript",
     "chapter_file": "chapter-036.md",
-    "line": 83,
+    "line": 85,
     "extracted_file": "src\\代码清单36-2_ 登录接口：锁定检查、凭据比对与 JWT 签发.ts",
     "source": "code/cases/saas-identity-platform-nextjs/src/app/api/v1/auth/login/route.ts"
   },
@@ -2939,7 +2635,7 @@
     "title": "代码清单36-3: 登录失败锁定器",
     "lang": "typescript",
     "chapter_file": "chapter-036.md",
-    "line": 161,
+    "line": 163,
     "extracted_file": "src\\代码清单36-3_ 登录失败锁定器.ts",
     "source": "code/cases/saas-identity-platform-nextjs/src/lib/login-lockout.ts"
   },
@@ -2947,7 +2643,7 @@
     "title": "代码清单36-4: API 层租户守卫",
     "lang": "typescript",
     "chapter_file": "chapter-036.md",
-    "line": 234,
+    "line": 236,
     "extracted_file": "src\\代码清单36-4_ API 层租户守卫.ts",
     "source": "code/cases/saas-identity-platform-nextjs/src/lib/tenant-guard.ts"
   },
@@ -2955,7 +2651,7 @@
     "title": "代码清单36-5: 页面层路由守卫",
     "lang": "typescript",
     "chapter_file": "chapter-036.md",
-    "line": 284,
+    "line": 286,
     "extracted_file": "src\\代码清单36-5_ 页面层路由守卫.ts",
     "source": "code/cases/saas-identity-platform-nextjs/src/components/require-auth.tsx"
   },
@@ -2963,7 +2659,7 @@
     "title": "代码清单36-6: 写入锁定阈值环境变量",
     "lang": "bash",
     "chapter_file": "chapter-036.md",
-    "line": 335,
+    "line": 337,
     "extracted_file": "src\\代码清单36-6_ 写入锁定阈值环境变量.sh",
     "source": null
   },

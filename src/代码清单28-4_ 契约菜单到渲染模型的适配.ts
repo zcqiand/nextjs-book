@@ -1,4 +1,4 @@
-/** 契约 MenuNode（shared tsp：id/label/path?/icon?/children?）→ 本地渲染 MenuNode。 */
+/** 契约 MenuNode（shared ts：id/label/path?/icon?/children?）→ 本地渲染 MenuNode。 */
 function adaptContractMenu(node: ContractMenuNode, index: number): MenuNode {
   const children = node.children ?? [];
   return {

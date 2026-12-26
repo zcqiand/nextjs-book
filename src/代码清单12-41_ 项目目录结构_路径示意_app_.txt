@@ -1,9 +1,0 @@
-app/
-├── @sidebar/
-│   └── page.tsx
-├── @header/
-│   └── page.tsx
-├── @content/
-│   └── page.tsx
-├── page.tsx
-└── layout.tsx

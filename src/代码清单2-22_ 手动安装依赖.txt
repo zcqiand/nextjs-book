@@ -1,2 +1,0 @@
-npm install next react react-dom
-npm install -D typescript @types/react @types/react-dom @types/node

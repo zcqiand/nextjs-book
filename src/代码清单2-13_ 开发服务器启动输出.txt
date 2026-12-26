@@ -1,3 +1,0 @@
-  ▲ Next.js 15.0.0
-  - Local:        http://localhost:3000
-  - Ready in 847ms

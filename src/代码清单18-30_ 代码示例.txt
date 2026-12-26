@@ -1,2 +1,0 @@
-# .env 用于构建时
-DATABASE_URL="postgresql://user:pass@host:5432/db"
