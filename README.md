@@ -1,5 +1,15 @@
 # Next.js from Basics to Project Practice - Code Listings
 
+## 📖 Buy the Book · 购买本书
+
+This repository is the companion code for the book. All editions & purchase links: **[https://author.xiangru.uk/books/nextjs](https://author.xiangru.uk/books/nextjs)**
+
+- Kindle (English): https://www.amazon.com/dp/B0HKLXF1VQ
+- Kindle (日本語): https://www.amazon.co.jp/dp/B0HFTPKRLG
+- Kindle（繁體中文）: https://www.amazon.com/dp/B0H32SXR49
+- Paperback (English): https://www.amazon.com/dp/B0HSPF7JX4
+- Paperback (日本語): https://www.amazon.co.jp/dp/B0HSPGGNGV
+
 English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
 ## About This Book
